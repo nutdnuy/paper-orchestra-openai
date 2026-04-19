@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Paper PDFs — excluded from public repo (licensing / slim repo)
+paper/
+papers/
+*.pdf
+
+# Generated manuscripts / figures (local outputs)
+outputs/
+generated/
+*.tex~
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz
