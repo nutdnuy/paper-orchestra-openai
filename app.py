@@ -442,7 +442,7 @@ with st.sidebar:
     st.markdown('<div class="qs-section">🧠 Text LLM (agents)</div>', unsafe_allow_html=True)
     llm_model = st.selectbox(
         "LLM",
-        options=["gpt-5.4", "gpt-4.1", "gpt-4o", "gpt-4o-mini"],
+        options=["gpt-5.4", "gpt-5.4-mini"],
         index=0,
         label_visibility="collapsed",
         help="Used for Outline / Writing / Refinement / tier-tagging agents.",
@@ -451,7 +451,7 @@ with st.sidebar:
     st.markdown('<div class="qs-section">🖼️ Image model (plotting)</div>', unsafe_allow_html=True)
     image_model = st.selectbox(
         "Image model",
-        options=["gpt-image-1", "dall-e-3"],
+        options=["dall-e-3"],
         index=0,
         label_visibility="collapsed",
         help="Generates conceptual diagrams. Statistical plots use matplotlib-via-LLM regardless.",
@@ -460,7 +460,7 @@ with st.sidebar:
     st.markdown('<div class="qs-section">👁️ Vision critic</div>', unsafe_allow_html=True)
     vision_model = st.selectbox(
         "Vision critic",
-        options=["gpt-4o", "gpt-4o-mini", "gpt-5.4"],
+        options=["gpt-5.4", "gpt-5.4-mini", "gpt-5.4"],
         index=0,
         label_visibility="collapsed",
         help="Judges generated figures in closed-loop refinement (Plotting Agent Step 2).",
